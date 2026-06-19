@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DIY Chemistry Videos | Titan Chemistry Portal</title>
+<style>
+:root {
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --text:#1f2937;
+  --muted:#6b7280;
+  --brand:#6f5cff;
+  --brand2:#2d7df6;
+  --line:#e5e7eb;
+  --soft:#eef2ff;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--text)}
+.hero{background:linear-gradient(135deg,#4930a3,#7b61ff 60%,#8aa5ff);color:white;text-align:center;padding:58px 20px 64px}
+.hero h1{font-size:clamp(2.2rem,5vw,4rem);margin:0 0 14px;font-weight:800;letter-spacing:.5px}
+.hero p{font-size:clamp(1rem,2vw,1.25rem);margin:0;opacity:.92}
+.wrap{max-width:1120px;margin:0 auto;padding:30px 18px 60px}
+.nav{display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:24px}
+.nav a{color:#4f46e5;text-decoration:none;font-weight:700}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 16px;color:var(--muted);box-shadow:0 6px 18px rgba(0,0,0,.04)}
+.note{background:white;border-left:6px solid var(--brand);border-radius:16px;padding:16px 20px;margin-bottom:20px;box-shadow:0 8px 25px rgba(0,0,0,.04);color:#4b5563}
+.toolbar{display:flex;gap:12px;margin:22px 0 28px;flex-wrap:wrap}
+.search{flex:1;min-width:260px;padding:17px 18px;border:1px solid var(--line);border-radius:18px;font-size:1rem;outline:none;background:white;box-shadow:0 8px 24px rgba(0,0,0,.04)}
+.btn-small{border:1px solid var(--line);background:#fff;border-radius:18px;padding:0 18px;color:#4b5563;cursor:pointer;font-weight:600}
+.book{background:var(--card);border:1px solid var(--line);border-radius:24px;margin:22px 0;padding:26px;box-shadow:0 12px 32px rgba(0,0,0,.06)}
+.book summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.book summary::-webkit-details-marker{display:none}
+.book h2{margin:0;font-size:1.65rem}
+.count{background:var(--soft);color:#5b46e8;border-radius:999px;padding:7px 13px;font-weight:800;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:22px}
+.video{border:1px solid var(--line);background:#fbfcff;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;min-height:100%;transition:transform .15s ease, box-shadow .15s ease}
+.video:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
+.thumb{aspect-ratio:16/9;background:#e5e7eb;display:block;width:100%;object-fit:cover}
+.video-body{padding:16px;display:flex;flex-direction:column;gap:14px;flex:1}
+.video-title{font-weight:800;font-size:1.02rem;line-height:1.35}
+.watch{margin-top:auto;display:inline-block;background:linear-gradient(135deg,var(--brand2),var(--brand));color:white;text-decoration:none;padding:11px 14px;border-radius:12px;font-weight:800;text-align:center}
+.hidden{display:none!important}
+.empty{display:none;text-align:center;color:var(--muted);padding:40px 0;font-size:1.1rem}
+.footer{text-align:center;color:#6b7280;margin-top:36px;font-size:.95rem}
+@media(max-width:640px){
+  .hero{padding:46px 16px}
+  .book{padding:20px}
+  .toolbar{flex-direction:column}
+  .btn-small{padding:14px 16px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <h1>🎥 DIY Chemistry Videos</h1>
+  <p>Learn Chemistry Visually • Titan Chemistry Portal</p>
+</header>
+
+<main class="wrap">
+  <div class="nav">
+    <a href="https://snorlaxhk.github.io/">← Back to Titan Chemistry Portal</a>
+    <span class="chip">YouTube links open in a new tab</span>
+  </div>
+
+  <div class="note">Use the search box to find a book, topic, keyword, or video title quickly.</div>
+
+  <div class="toolbar">
+    <input id="search" class="search" placeholder="Search, e.g. Hess, electrolysis, Book 2A..." />
+    <button class="btn-small" onclick="expandAll()">Expand all</button>
+    <button class="btn-small" onclick="collapseAll()">Collapse all</button>
+  </div>
+
+  <div id="empty" class="empty">No videos found. Try another keyword.</div>
+
+  <details class="book" data-book="Book 1B" open>
+    <summary><h2>📘 Book 1B</h2><span class="count">5 videos</span></summary>
+    <div class="grid">
+      <article class="video" data-search="book 1b atomic model, atomic number and mass number">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/jjw7p3a91SA/hqdefault.jpg" alt="Atomic model, atomic number and mass number thumbnail">
+        <div class="video-body">
+          <div class="video-title">Atomic model, atomic number and mass number</div>
+          <a class="watch" href="https://youtu.be/jjw7p3a91SA" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 1b pure substance and mixture">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/XKJGgNFdDQg/hqdefault.jpg" alt="Pure substance and mixture thumbnail">
+        <div class="video-body">
+          <div class="video-title">Pure substance and mixture</div>
+          <a class="watch" href="https://youtu.be/XKJGgNFdDQg" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 1b nacl structure (reel)">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/5vVEgFUvkQY/hqdefault.jpg" alt="NaCl structure (reel) thumbnail">
+        <div class="video-body">
+          <div class="video-title">NaCl structure (reel)</div>
+          <a class="watch" href="https://youtu.be/5vVEgFUvkQY" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 1b cscl structure (reel)">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/4w42i2qLMx8/hqdefault.jpg" alt="CsCl structure (reel) thumbnail">
+        <div class="video-body">
+          <div class="video-title">CsCl structure (reel)</div>
+          <a class="watch" href="https://youtu.be/4w42i2qLMx8" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 1b how to draw the structure of diamond?">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/WvFXebPkz5M/hqdefault.jpg" alt="How to draw the structure of diamond? thumbnail">
+        <div class="video-body">
+          <div class="video-title">How to draw the structure of diamond?</div>
+          <a class="watch" href="https://youtu.be/WvFXebPkz5M" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+    </div>
+  </details>
+
+  <details class="book" data-book="Book 2A" open>
+    <summary><h2>📘 Book 2A</h2><span class="count">9 videos</span></summary>
+    <div class="grid">
+      <article class="video" data-search="book 2a how to answer the questions in unit 14?">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/lBIcn1pCVzY/hqdefault.jpg" alt="How to answer the questions in Unit 14? thumbnail">
+        <div class="video-body">
+          <div class="video-title">How to answer the questions in Unit 14?</div>
+          <a class="watch" href="https://youtu.be/lBIcn1pCVzY" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 2a unit 15 ph value">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/zzqE5GcIHyk/hqdefault.jpg" alt="Unit 15 pH value thumbnail">
+        <div class="video-body">
+          <div class="video-title">Unit 15 pH value</div>
+          <a class="watch" href="https://youtu.be/zzqE5GcIHyk" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 2a unit 17 back titration example">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/d_3XW1wncKs/hqdefault.jpg" alt="Unit 17 Back titration example thumbnail">
+        <div class="video-body">
+          <div class="video-title">Unit 17 Back titration example</div>
+          <a class="watch" href="https://youtu.be/d_3XW1wncKs" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 2a unit 15 strength of acids and alkalis">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/QuGcJ8AibqE/hqdefault.jpg" alt="Unit 15 Strength of acids and alkalis thumbnail">
+        <div class="video-body">
+          <div class="video-title">Unit 15 Strength of acids and alkalis</div>
+          <a class="watch" href="https://youtu.be/QuGcJ8AibqE" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 2a calculation: empirical formula">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/ojP3GCKY2pM/hqdefault.jpg" alt="Calculation: Empirical formula thumbnail">
+        <div class="video-body">
+          <div class="video-title">Calculation: Empirical formula</div>
+          <a class="watch" href="https://youtu.be/ojP3GCKY2pM" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 2a unit 15 concentration and molarity">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/-WzOPBGOi44/hqdefault.jpg" alt="Unit 15 Concentration and molarity thumbnail">
+        <div class="video-body">
+          <div class="video-title">Unit 15 Concentration and molarity</div>
+          <a class="watch" href="https://youtu.be/-WzOPBGOi44" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 2a unit 1 6 s alt preparation">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/c7V-Qxnr6qo/hqdefault.jpg" alt="Unit 1 6 S alt preparation thumbnail">
+        <div class="video-body">
+          <div class="video-title">Unit 1 6 S alt preparation</div>
+          <a class="watch" href="https://youtu.be/c7V-Qxnr6qo" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 2a unit 16 precipitation">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/b9YS4uEfUkY/hqdefault.jpg" alt="Unit 16 Precipitation thumbnail">
+        <div class="video-body">
+          <div class="video-title">Unit 16 Precipitation</div>
+          <a class="watch" href="https://youtu.be/b9YS4uEfUkY" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 2a ph value in equivalence point">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/Ft4ktO92MhM/hqdefault.jpg" alt="pH value in equivalence point thumbnail">
+        <div class="video-body">
+          <div class="video-title">pH value in equivalence point</div>
+          <a class="watch" href="https://youtu.be/Ft4ktO92MhM" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+    </div>
+  </details>
+
+  <details class="book" data-book="Book 2B">
+    <summary><h2>📘 Book 2B</h2><span class="count">4 videos</span></summary>
+    <div class="grid">
+      <article class="video" data-search="book 2b electrolysis basic concepts">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/jrptACKagb4/hqdefault.jpg" alt="Electrolysis Basic concepts thumbnail">
+        <div class="video-body">
+          <div class="video-title">Electrolysis Basic concepts</div>
+          <a class="watch" href="https://youtu.be/jrptACKagb4" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 2b electrolysis">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/s1fdZ9r2E8k/hqdefault.jpg" alt="Electrolysis thumbnail">
+        <div class="video-body">
+          <div class="video-title">Electrolysis</div>
+          <a class="watch" href="https://youtu.be/s1fdZ9r2E8k" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 2b electrolysis preferential discharge 1 (concentration)">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/dKjoEvJDU7E/hqdefault.jpg" alt="Electrolysis Preferential discharge 1 (concentration) thumbnail">
+        <div class="video-body">
+          <div class="video-title">Electrolysis Preferential discharge 1 (concentration)</div>
+          <a class="watch" href="https://youtu.be/dKjoEvJDU7E" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 2b electrolysis preferential discharge 2 (nature of electrode)">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/9XdZ8esV5Iw/hqdefault.jpg" alt="Electrolysis Preferential discharge 2 (nature of electrode) thumbnail">
+        <div class="video-body">
+          <div class="video-title">Electrolysis Preferential discharge 2 (nature of electrode)</div>
+          <a class="watch" href="https://youtu.be/9XdZ8esV5Iw" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+    </div>
+  </details>
+
+  <details class="book" data-book="Book 2C">
+    <summary><h2>📘 Book 2C</h2><span class="count">3 videos</span></summary>
+    <div class="grid">
+      <article class="video" data-search="book 2c intermolecular force (part 1)">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/YspjoPoZ4ww/hqdefault.jpg" alt="Intermolecular force (Part 1) thumbnail">
+        <div class="video-body">
+          <div class="video-title">Intermolecular force (Part 1)</div>
+          <a class="watch" href="https://youtu.be/YspjoPoZ4ww" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 2c unit 23 shapes of molecule">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/xWEG7zral5M/hqdefault.jpg" alt="Unit 23 Shapes of molecule thumbnail">
+        <div class="video-body">
+          <div class="video-title">Unit 23 Shapes of molecule</div>
+          <a class="watch" href="https://youtu.be/xWEG7zral5M" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 2c unit 23 vsepr theory">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/vs8-rYbjPvM/hqdefault.jpg" alt="Unit 23 VSEPR theory thumbnail">
+        <div class="video-body">
+          <div class="video-title">Unit 23 VSEPR theory</div>
+          <a class="watch" href="https://youtu.be/vs8-rYbjPvM" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+    </div>
+  </details>
+
+  <details class="book" data-book="Book 3A">
+    <summary><h2>📘 Book 3A</h2><span class="count">11 videos</span></summary>
+    <div class="grid">
+      <article class="video" data-search="book 3a air pollution">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/rWDNPvPnNXA/hqdefault.jpg" alt="Air pollution thumbnail">
+        <div class="video-body">
+          <div class="video-title">Air pollution</div>
+          <a class="watch" href="https://youtu.be/rWDNPvPnNXA" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 3a homologous series &amp; functional group">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/zAiz0QAbVjg/hqdefault.jpg" alt="Homologous series &amp; functional group thumbnail">
+        <div class="video-body">
+          <div class="video-title">Homologous series &amp; functional group</div>
+          <a class="watch" href="https://youtu.be/zAiz0QAbVjg" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 3a fractional distillation">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/GxttfwNdFx8/hqdefault.jpg" alt="Fractional distillation thumbnail">
+        <div class="video-body">
+          <div class="video-title">Fractional distillation</div>
+          <a class="watch" href="https://youtu.be/GxttfwNdFx8" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 3a naming of alkane">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/8i2dpYC4Los/hqdefault.jpg" alt="Naming of alkane thumbnail">
+        <div class="video-body">
+          <div class="video-title">Naming of alkane</div>
+          <a class="watch" href="https://youtu.be/8i2dpYC4Los" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 3a unit 27 alkane (substitution reaction)">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/rHVP2MQWw1M/hqdefault.jpg" alt="Unit 27 alkane (substitution reaction) thumbnail">
+        <div class="video-body">
+          <div class="video-title">Unit 27 alkane (substitution reaction)</div>
+          <a class="watch" href="https://youtu.be/rHVP2MQWw1M" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 3a unit 27 alkane">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/yt6wqQIS6i4/hqdefault.jpg" alt="Unit 27 Alkane thumbnail">
+        <div class="video-body">
+          <div class="video-title">Unit 27 Alkane</div>
+          <a class="watch" href="https://youtu.be/yt6wqQIS6i4" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 3a unit 27 alkene">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/Fvn4aIa7Znw/hqdefault.jpg" alt="Unit 27 Alkene thumbnail">
+        <div class="video-body">
+          <div class="video-title">Unit 27 Alkene</div>
+          <a class="watch" href="https://youtu.be/Fvn4aIa7Znw" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 3a organic naming with different functional groups (part 1)">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/-XvF31n_vpA/hqdefault.jpg" alt="Organic naming with different functional groups (part 1) thumbnail">
+        <div class="video-body">
+          <div class="video-title">Organic naming with different functional groups (part 1)</div>
+          <a class="watch" href="https://youtu.be/-XvF31n_vpA" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 3a organic naming with different functional groups (part 2 )">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/yZG-ivLYv-o/hqdefault.jpg" alt="Organic naming with different functional groups (part 2 ) thumbnail">
+        <div class="video-body">
+          <div class="video-title">Organic naming with different functional groups (part 2 )</div>
+          <a class="watch" href="https://youtu.be/yZG-ivLYv-o" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 3a detergent 1">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/r6VrvgOqrvk/hqdefault.jpg" alt="Detergent 1 thumbnail">
+        <div class="video-body">
+          <div class="video-title">Detergent 1</div>
+          <a class="watch" href="https://youtu.be/r6VrvgOqrvk" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 3a detergent 2">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/TjnetDW8sII/hqdefault.jpg" alt="Detergent 2 thumbnail">
+        <div class="video-body">
+          <div class="video-title">Detergent 2</div>
+          <a class="watch" href="https://youtu.be/TjnetDW8sII" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+    </div>
+  </details>
+
+  <details class="book" data-book="Book 3B">
+    <summary><h2>📘 Book 3B</h2><span class="count">8 videos</span></summary>
+    <div class="grid">
+      <article class="video" data-search="book 3b organic naming with different functional groups (part 3 )">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/8kcjr-8kXrk/hqdefault.jpg" alt="Organic naming with different functional groups (part 3 ) thumbnail">
+        <div class="video-body">
+          <div class="video-title">Organic naming with different functional groups (part 3 )</div>
+          <a class="watch" href="https://youtu.be/8kcjr-8kXrk" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 3b isomerism part 1: structural isomer">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/Lu3pINxdKA4/hqdefault.jpg" alt="Isomerism Part 1: Structural isomer thumbnail">
+        <div class="video-body">
+          <div class="video-title">Isomerism Part 1: Structural isomer</div>
+          <a class="watch" href="https://youtu.be/Lu3pINxdKA4" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 3b isomerism part 2 : geometrical isomer">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/VLt-QYAuR_Y/hqdefault.jpg" alt="Isomerism Part 2 : Geometrical isomer thumbnail">
+        <div class="video-body">
+          <div class="video-title">Isomerism Part 2 : Geometrical isomer</div>
+          <a class="watch" href="https://youtu.be/VLt-QYAuR_Y" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 3b isomerism part 3 : enantiom er">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/3zn0JWldgs4/hqdefault.jpg" alt="Isomerism Part 3 : Enantiom er thumbnail">
+        <div class="video-body">
+          <div class="video-title">Isomerism Part 3 : Enantiom er</div>
+          <a class="watch" href="https://youtu.be/3zn0JWldgs4" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 3b isomerism part 3.1: enantiomer more">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/sxWQ6U0Jy9U/hqdefault.jpg" alt="Isomerism Part 3.1: Enantiomer more thumbnail">
+        <div class="video-body">
+          <div class="video-title">Isomerism Part 3.1: Enantiomer more</div>
+          <a class="watch" href="https://youtu.be/sxWQ6U0Jy9U" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 3b plane polarize light?">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/t0tXN5Ag7yg/hqdefault.jpg" alt="Plane polarize light? thumbnail">
+        <div class="video-body">
+          <div class="video-title">Plane polarize light?</div>
+          <a class="watch" href="https://youtu.be/t0tXN5Ag7yg" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 3b reactions of different functional groups (part 1)">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/AQdeUDR6lnc/hqdefault.jpg" alt="Reactions of different functional groups (part 1) thumbnail">
+        <div class="video-body">
+          <div class="video-title">Reactions of different functional groups (part 1)</div>
+          <a class="watch" href="https://youtu.be/AQdeUDR6lnc" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 3b reactions of different functional groups (part 2)">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/ZbEI1AaGnUI/hqdefault.jpg" alt="Reactions of different functional groups (part 2) thumbnail">
+        <div class="video-body">
+          <div class="video-title">Reactions of different functional groups (part 2)</div>
+          <a class="watch" href="https://youtu.be/ZbEI1AaGnUI" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+    </div>
+  </details>
+
+  <details class="book" data-book="Book 3C">
+    <summary><h2>📘 Book 3C</h2><span class="count">2 videos</span></summary>
+    <div class="grid">
+      <article class="video" data-search="book 3c extrapolation">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/-zyAb2lA36s/hqdefault.jpg" alt="Extrapolation thumbnail">
+        <div class="video-body">
+          <div class="video-title">Extrapolation</div>
+          <a class="watch" href="https://youtu.be/-zyAb2lA36s" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 3c hess&#x27;s law">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/7bFG3xC5nMg/hqdefault.jpg" alt="Hess&#x27;s Law thumbnail">
+        <div class="video-body">
+          <div class="video-title">Hess&#x27;s Law</div>
+          <a class="watch" href="https://youtu.be/7bFG3xC5nMg" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+    </div>
+  </details>
+
+  <details class="book" data-book="Book 4A">
+    <summary><h2>📘 Book 4A</h2><span class="count">6 videos</span></summary>
+    <div class="grid">
+      <article class="video" data-search="book 4a introducing rates of reaction">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/iHAMwtrDa6s/hqdefault.jpg" alt="Introducing rates of reaction thumbnail">
+        <div class="video-body">
+          <div class="video-title">Introducing rates of reaction</div>
+          <a class="watch" href="https://youtu.be/iHAMwtrDa6s" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 4a introducing rates of reaction part 1">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/f9V1uFc0LSY/hqdefault.jpg" alt="Introducing rates of reaction Part 1 thumbnail">
+        <div class="video-body">
+          <div class="video-title">Introducing rates of reaction Part 1</div>
+          <a class="watch" href="https://youtu.be/f9V1uFc0LSY" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 4a introducing rates of reaction part 2">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/slpjLr538Tk/hqdefault.jpg" alt="Introducing rates of reaction Part 2 thumbnail">
+        <div class="video-body">
+          <div class="video-title">Introducing rates of reaction Part 2</div>
+          <a class="watch" href="https://youtu.be/slpjLr538Tk" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 4a avogadro &#x27;s law">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/-9aSBn8r1oI/hqdefault.jpg" alt="Avogadro &#x27;s Law thumbnail">
+        <div class="video-body">
+          <div class="video-title">Avogadro &#x27;s Law</div>
+          <a class="watch" href="https://youtu.be/-9aSBn8r1oI" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 4a factors affecting reaction rate">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/CdnG-8NOEBU/hqdefault.jpg" alt="Factors affecting reaction rate thumbnail">
+        <div class="video-body">
+          <div class="video-title">Factors affecting reaction rate</div>
+          <a class="watch" href="https://youtu.be/CdnG-8NOEBU" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 4a gas volume">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/5zVcKbmUr10/hqdefault.jpg" alt="Gas volume thumbnail">
+        <div class="video-body">
+          <div class="video-title">Gas volume</div>
+          <a class="watch" href="https://youtu.be/5zVcKbmUr10" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+    </div>
+  </details>
+
+  <details class="book" data-book="Book 4B">
+    <summary><h2>📘 Book 4B</h2><span class="count">7 videos</span></summary>
+    <div class="grid">
+      <article class="video" data-search="book 4b equilibrium introduction">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/-hXCLVKmv9M/hqdefault.jpg" alt="Equilibrium Introduction thumbnail">
+        <div class="video-body">
+          <div class="video-title">Equilibrium Introduction</div>
+          <a class="watch" href="https://youtu.be/-hXCLVKmv9M" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 4b equilibrium introduction part 1">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/R7NVrXkwb_s/hqdefault.jpg" alt="Equilibrium Introduction Part 1 thumbnail">
+        <div class="video-body">
+          <div class="video-title">Equilibrium Introduction Part 1</div>
+          <a class="watch" href="https://youtu.be/R7NVrXkwb_s" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 4b equilibrium introduction part 2">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/PDx87pP9rh4/hqdefault.jpg" alt="Equilibrium Introduction Part 2 thumbnail">
+        <div class="video-body">
+          <div class="video-title">Equilibrium Introduction Part 2</div>
+          <a class="watch" href="https://youtu.be/PDx87pP9rh4" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 4b equilibrium affecting factors">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/XrarTBU5lxE/hqdefault.jpg" alt="Equilibrium Affecting factors thumbnail">
+        <div class="video-body">
+          <div class="video-title">Equilibrium Affecting factors</div>
+          <a class="watch" href="https://youtu.be/XrarTBU5lxE" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 4b equilibrium affecting factors part 1">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/HmbWHO-KHZ4/hqdefault.jpg" alt="Equilibrium Affecting factors Part 1 thumbnail">
+        <div class="video-body">
+          <div class="video-title">Equilibrium Affecting factors Part 1</div>
+          <a class="watch" href="https://youtu.be/HmbWHO-KHZ4" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 4b equilibrium affecting factors part 2">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/82BJOfHvxlM/hqdefault.jpg" alt="Equilibrium Affecting factors Part 2 thumbnail">
+        <div class="video-body">
+          <div class="video-title">Equilibrium Affecting factors Part 2</div>
+          <a class="watch" href="https://youtu.be/82BJOfHvxlM" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 4b equilibrium equilibrium law">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/YspNTp0GMPw/hqdefault.jpg" alt="Equilibrium Equilibrium Law thumbnail">
+        <div class="video-body">
+          <div class="video-title">Equilibrium Equilibrium Law</div>
+          <a class="watch" href="https://youtu.be/YspNTp0GMPw" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+    </div>
+  </details>
+
+  <details class="book" data-book="Book 5">
+    <summary><h2>📘 Book 5</h2><span class="count">6 videos</span></summary>
+    <div class="grid">
+      <article class="video" data-search="book 5 periodic table 懶人包">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/ozAVXJPvhIo/hqdefault.jpg" alt="Periodic table 懶人包 thumbnail">
+        <div class="video-body">
+          <div class="video-title">Periodic table 懶人包</div>
+          <a class="watch" href="https://youtu.be/ozAVXJPvhIo" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 5 transition metal">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/zsd_fTz5tSA/hqdefault.jpg" alt="Transition metal thumbnail">
+        <div class="video-body">
+          <div class="video-title">Transition metal</div>
+          <a class="watch" href="https://youtu.be/zsd_fTz5tSA" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 5 transition metal 1">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/8l63-lYt1tQ/hqdefault.jpg" alt="Transition metal 1 thumbnail">
+        <div class="video-body">
+          <div class="video-title">Transition metal 1</div>
+          <a class="watch" href="https://youtu.be/8l63-lYt1tQ" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 5 transition metal 2">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/LlYr5LZ2UlM/hqdefault.jpg" alt="Transition metal 2 thumbnail">
+        <div class="video-body">
+          <div class="video-title">Transition metal 2</div>
+          <a class="watch" href="https://youtu.be/LlYr5LZ2UlM" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 5 periodicity 1">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/j7S6qNPlA9E/hqdefault.jpg" alt="Periodicity 1 thumbnail">
+        <div class="video-body">
+          <div class="video-title">Periodicity 1</div>
+          <a class="watch" href="https://youtu.be/j7S6qNPlA9E" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 5 periodicity 2">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/2d4j8BnXqU8/hqdefault.jpg" alt="Periodicity 2 thumbnail">
+        <div class="video-body">
+          <div class="video-title">Periodicity 2</div>
+          <a class="watch" href="https://youtu.be/2d4j8BnXqU8" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+    </div>
+  </details>
+
+  <details class="book" data-book="Book 6">
+    <summary><h2>📘 Book 6</h2><span class="count">2 videos</span></summary>
+    <div class="grid">
+      <article class="video" data-search="book 6 order of reaction">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/uEOdWFUlDyk/hqdefault.jpg" alt="Order of reaction thumbnail">
+        <div class="video-body">
+          <div class="video-title">Order of reaction</div>
+          <a class="watch" href="https://youtu.be/uEOdWFUlDyk" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 6 unit 43 vitamin c">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/vwW22ce0QRc/hqdefault.jpg" alt="Unit 43 Vitamin C thumbnail">
+        <div class="video-body">
+          <div class="video-title">Unit 43 Vitamin C</div>
+          <a class="watch" href="https://youtu.be/vwW22ce0QRc" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+    </div>
+  </details>
+
+  <details class="book" data-book="Book 8">
+    <summary><h2>📘 Book 8</h2><span class="count">2 videos</span></summary>
+    <div class="grid">
+      <article class="video" data-search="book 8 mass spectrometer structure 1">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/9fSiKuaNRaY/hqdefault.jpg" alt="Mass spectrometer structure 1 thumbnail">
+        <div class="video-body">
+          <div class="video-title">Mass spectrometer structure 1</div>
+          <a class="watch" href="https://youtu.be/9fSiKuaNRaY" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="book 8 mass spectrometer structure 2">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/-F05-k4irtI/hqdefault.jpg" alt="Mass spectrometer structure 2 thumbnail">
+        <div class="video-body">
+          <div class="video-title">Mass spectrometer structure 2</div>
+          <a class="watch" href="https://youtu.be/-F05-k4irtI" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+    </div>
+  </details>
+
+  <details class="book" data-book="AC topics">
+    <summary><h2>📘 AC topics</h2><span class="count">6 videos</span></summary>
+    <div class="grid">
+      <article class="video" data-search="ac topics what is color">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/msBcphs3IdE/hqdefault.jpg" alt="What is color thumbnail">
+        <div class="video-body">
+          <div class="video-title">What is color</div>
+          <a class="watch" href="https://youtu.be/msBcphs3IdE" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="ac topics emission spectrum 發射光譜">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/0w8rGJ-b3ms/hqdefault.jpg" alt="Emission spectrum 發射光譜 thumbnail">
+        <div class="video-body">
+          <div class="video-title">Emission spectrum 發射光譜</div>
+          <a class="watch" href="https://youtu.be/0w8rGJ-b3ms" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="ac topics unit b electronic structure part 1 電子排序">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/fpyyWNBEsIw/hqdefault.jpg" alt="Unit B Electronic structure Part 1 電子排序 thumbnail">
+        <div class="video-body">
+          <div class="video-title">Unit B Electronic structure Part 1 電子排序</div>
+          <a class="watch" href="https://youtu.be/fpyyWNBEsIw" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="ac topics unit b electronic structure part 2 電子排序">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/TeH0Uk7lCXk/hqdefault.jpg" alt="Unit B Electronic structure Part 2 電子排序 thumbnail">
+        <div class="video-body">
+          <div class="video-title">Unit B Electronic structure Part 2 電子排序</div>
+          <a class="watch" href="https://youtu.be/TeH0Uk7lCXk" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="ac topics ph of weak acid / alkali">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/OeND8_1R3Bs/hqdefault.jpg" alt="pH of weak acid / alkali thumbnail">
+        <div class="video-body">
+          <div class="video-title">pH of weak acid / alkali</div>
+          <a class="watch" href="https://youtu.be/OeND8_1R3Bs" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+      <article class="video" data-search="ac topics ph vs poh">
+        <img class="thumb" loading="lazy" src="https://img.youtube.com/vi/01c-EOQxoYQ/hqdefault.jpg" alt="pH vs pOH thumbnail">
+        <div class="video-body">
+          <div class="video-title">pH vs pOH</div>
+          <a class="watch" href="https://youtu.be/01c-EOQxoYQ" target="_blank" rel="noopener">▶ Watch Video</a>
+        </div>
+      </article>
+    </div>
+  </details>
+
+  <div class="footer">DIY Chemistry Videos · Built for GitHub Pages</div>
+</main>
+
+<script>
+const searchInput = document.getElementById('search');
+const books = Array.from(document.querySelectorAll('.book'));
+const empty = document.getElementById('empty');
+
+function filterVideos() {
+  const q = searchInput.value.trim().toLowerCase();
+  let totalVisible = 0;
+
+  books.forEach(book => {
+    const videos = Array.from(book.querySelectorAll('.video'));
+    let visibleInBook = 0;
+
+    videos.forEach(video => {
+      const match = video.dataset.search.includes(q);
+      video.classList.toggle('hidden', !match);
+      if (match) visibleInBook++;
+    });
+
+    book.classList.toggle('hidden', visibleInBook === 0);
+    if (q && visibleInBook > 0) book.open = true;
+    totalVisible += visibleInBook;
+  });
+
+  empty.style.display = totalVisible === 0 ? 'block' : 'none';
+}
+
+function expandAll(){ books.forEach(b => b.open = true); }
+function collapseAll(){ books.forEach(b => b.open = false); }
+
+searchInput.addEventListener('input', filterVideos);
+</script>
+</body>
+</html>
